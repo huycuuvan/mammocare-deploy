@@ -35,7 +35,7 @@ $cont = Contact::getContact();
      * Thêm class translate-x để hiển thị menu con ngay khi click vào button có class show_menu
      */
     $have_submenu = ['product','cat','brand'.'property-value','property','buyer','news','cat-news','album','pictures','video','configure','contact','seo','tab','roles','task','partner','menu','booking'];
-    $tasks = $this->params['task_allowed'];
+    $tasks = isset($this->params['task_allowed']) && is_array($this->params['task_allowed']) ? $this->params['task_allowed'] : [];
     $func_allowed = array_keys($tasks);
     ?>
     <!-- Begin sidebar -->
