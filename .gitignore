@@ -1,0 +1,97 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Yii Framework
+/runtime/
+/runtime/*
+!/runtime/.gitignore
+/runtime/.htaccess
+/runtime/index.html
+
+# Assets
+/web/assets/
+/web/assets/*
+!/web/assets/.gitignore
+/web/assets/.htaccess
+/web/assets/index.html
+
+# Frontend
+/frontend/runtime/
+/frontend/runtime/*
+!/frontend/runtime/.gitignore
+/frontend/runtime/.htaccess
+/frontend/runtime/index.html
+/frontend/web/assets/
+/frontend/web/assets/*
+!/frontend/web/assets/.gitignore
+/frontend/web/assets/.htaccess
+/frontend/web/assets/index.html
+
+# Backend
+/backend/runtime/
+/backend/runtime/*
+!/backend/runtime/.gitignore
+/backend/runtime/.htaccess
+/backend/runtime/index.html
+/backend/web/assets/
+/backend/web/assets/*
+!/backend/web/assets/.gitignore
+/backend/web/assets/.htaccess
+/backend/web/assets/index.html
+
+# Console
+/console/runtime/
+/console/runtime/*
+!/console/runtime/.gitignore
+
+# Composer
+/vendor/
+
+# Tests
+/tests/
+/tests/*
+!/tests/.gitignore
+/tests/_support/
+/tests/_output/
+/common/tests/_support/
+/common/tests/_output/
+/backend/tests/_support/
+/backend/tests/_output/
+/frontend/tests/_support/
+/frontend/tests/_output/
+
+# Logs
+*.log
+error_log
+
+# Config files (uncomment nếu muốn giữ local config riêng)
+# /common/config/main-local.php
+# /common/config/params-local.php
+# /frontend/config/main-local.php
+# /frontend/config/params-local.php
+# /backend/config/main-local.php
+# /backend/config/params-local.php
+# /console/config/main-local.php
+# /console/config/params-local.php
+
+# Uploads (uncomment nếu muốn version control uploads)
+/upload/cdn/.ckfinder/cache/
+/upload/cdn/.ckfinder/cache/**
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+

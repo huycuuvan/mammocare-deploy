@@ -1,0 +1,80 @@
+/* .table th, .table td {
+	padding: 8px;
+	vertical-align: baseline;
+} */
+
+
+/* Begin pagination */
+.pagination {
+	display: -ms-flexbox;
+    display: flex;
+    padding-left: 0;
+    list-style: none;
+    border-radius: .25rem;
+    margin-bottom: 0 !important;
+    margin-top: 10px !important;
+}
+.pagination li a, .pagination li span {
+	position: relative;
+    display: block;
+    padding: .5rem .75rem;
+    margin-left: -1px;
+    line-height: 1.25;
+    color: #007bff;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    text-decoration: none;
+}
+.pagination li a:not(:disabled):not(.disabled) {
+    cursor: pointer;
+}
+.pagination li.disabled span {
+    color: #999;
+    pointer-events: none;
+    cursor: auto;
+    background-color: #fff;
+    border-color: #dee2e6;
+}
+.pagination li:first-child a, .pagination li:first-child span {
+    margin-left: 0;
+    border-top-left-radius: .25rem;
+    border-bottom-left-radius: .25rem;
+}
+.pagination li.active a {
+    z-index: 1;
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.pagination li:last-child a, .pagination li:last-child span {
+    border-top-right-radius: .25rem;
+    border-bottom-right-radius: .25rem;
+}
+/* End pagination */
+
+
+.sidebar_c .menu_sc > ul > li > a.has_sub {
+	position: relative;
+}
+.sidebar_c .menu_sc > ul > li > a.has_sub:before {
+	content: "";
+	position: absolute;
+	top: 15px;
+    right: 10px;
+	width: 5px;
+	height: 5px;
+	border-top: 1px solid #666;
+	border-right: 1px solid #666;
+	transform: rotate(45deg);
+	-webkit-transform: rotate(45deg);
+	-moz-transform: rotate(45deg);
+	transition: all .3s;
+	-webkit-transition: all .3s;
+	-moz-transition: all .3s;
+}
+.sidebar_c .menu_sc > ul > li:hover > a.has_sub:before,
+.sidebar_c .menu_sc > ul > li.active > a.has_sub:before {
+	transform: rotate(135deg);
+	-webkit-transform: rotate(135deg);
+	-moz-transform: rotate(135deg);
+}
