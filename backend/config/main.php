@@ -73,6 +73,7 @@ $config = [
             'errorAction' => 'site/error',
         ],
         'urlManager' => [
+        'baseUrl' => '/admin',
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'enableStrictParsing' => false,
@@ -94,18 +95,5 @@ $config = [
     'params' => $params,
 ];
 
-if (!YII_ENV_TEST) {
-    // configuration adjustments for 'dev' environment
-    // Temporarily disable debug module to avoid deprecated warnings
-    // $config['bootstrap'][] = 'debug';
-    // $config['modules']['debug'] = [
-    //     'class' => 'yii\debug\Module',
-    // ];
-
-    $config['bootstrap'][] = 'gii';
-    $config['modules']['gii'] = [
-        'class' => 'yii\gii\Module',
-    ];
-}
 
 return $config;
